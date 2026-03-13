@@ -1,0 +1,40 @@
+header {
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+section {
+    scroll-margin-top: 80px;
+}
+
+.carousel-item img {
+    max-height: 500px;
+    object-fit: cover;
+}
+
+.nav-tabs .nav-link {
+    color: #b395d3;
+}
+
+.nav-tabs .nav-link:hover {
+    color: #000;
+}
+
+.card-body a, #btn-tabs {
+    background-color: #b395d3;
+    color: #fff;
+}
+
+.card-body a:hover, #btn-tabs:hover {
+    background-color: #c4b1d8;
+    color: #fff;
+}
+
+time {
+    display: block;
+}
+
+.post {
+    margin-bottom: 24px;
+}
